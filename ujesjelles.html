@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>
+Ujësjellës dhe Hidro-Sanitar | FABEND HOME
+</title>
+
+<meta name="description" content="Instalime profesionale ujësjellësi, kanalizimi dhe sanitari për shtëpi dhe biznese.">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <img src="images/fabend.jpg">
+        <h1>FABEND <span>HOME</span></h1>
+    </div>
+
+    <!-- NAV MENU (FIXED) -->
+    <nav id="nav-menu">
+        <a href="index.html#home">BALLINA</a>
+        <a href="index.html#about">RRETH NESH</a>
+        <a href="index.html#services">SHËRBIMET</a>
+        <a href="index.html#gallery">GALERIA</a>
+        <a href="index.html#contact">KONTAKT</a>
+    </nav>
+
+    <!-- HAMBURGER -->
+    <button class="hamburger" id="hamburger-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+</header>
+
+<section class="service-hero">
+
+    <div class="overlay"></div>
+
+    <img src="images/ujesjelles.jpg">
+
+    <div class="service-hero-text">
+
+        <h1>UJËSJELLËS</h1>
+
+        <p>
+            Instalime moderne • Efikasitet • Cilësi profesionale
+        </p>
+
+    </div>
+
+</section>
+
+<section class="service-details">
+
+    <div class="service-grid">
+
+        <div class="service-info">
+
+            <h2>Sisteme Moderne të Ujësjellësit</h2>
+
+            <p>
+                Ofrim profesional për instalime të ujësjellësit
+                për çdo lloj objekti dhe ambienti.
+            </p>
+
+            <p>
+                Punime cilësore dhe sisteme moderne për funksionim
+                të sigurt dhe afatgjatë.
+            </p>
+
+            <div class="service-features">
+                <div>✔ Gypa Cilësorë</div>
+                <div>✔ Instalime Moderne</div>
+                <div>✔ Riparime Profesionale</div>
+                <div>✔ Zgjidhje Afatgjata</div>
+            </div>
+
+            <a href="index.html#services" class="service-btn">
+                ← Kthehu
+            </a>
+
+        </div>
+
+        <div class="service-side-image">
+            <img src="images/ujesjelles.jpg">
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>© 2026 FABEND HOME • All Rights Reserved</p>
+
+    <p>
+        Klima • Ngrohje • Ujësjellës • Sanitari • Kanalizim
+    </p>
+
+</footer>
+
+<!-- HAMBURGER SCRIPT -->
+<script>
+
+const hamburger = document.getElementById('hamburger-btn');
+const navMenu = document.getElementById('nav-menu');
+
+hamburger.addEventListener('click', function() {
+    hamburger.classList.toggle('active');
+    navMenu.classList.toggle('active');
+});
+
+// mbyll menu kur klikon link
+document.querySelectorAll('#nav-menu a').forEach(link => {
+    link.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        navMenu.classList.remove('active');
+    });
+});
+
+</script>
+
+</body>
+</html>
